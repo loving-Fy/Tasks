@@ -27,12 +27,14 @@ CSS的“层叠”特性意味着多个样式可以作用于同一个元素，�
 
 ### 二、CSS的基本语法与引入方式
 
+~~~css
 行内样式： <p style="color:red"> 优先级高，难维护，少用
-内部样式： <style> p{...} </style> 单页面用
-外部样式： <link rel="stylesheet" href="style.css"> 可复用
-
-<!-- 外部样式（推荐） -->
+内部样式： <style> p{...} </style>​ 单页面用
+外部样式： <link rel="stylesheet" href="style.css"> 可复用 <!-- 外部样式（推荐） -->
 <link rel="stylesheet" href="style.css">
+~~~
+
+
 
 基础语法结构是由选择器、花括号和声明块组成的。选择器指向需要改变样式的HTML元素，花括号内部包裹一条或多条具体的样式规则。
 
@@ -42,100 +44,104 @@ CSS注释使用 /* 注释内容 */ 的格式，它可以跨越多行，且不会
 
 #### 1.基础选择器
 
-p { }              /* 标签选择器：所有 p */
-.class { }         /* 类选择器：class="class" */
-#id { }            /* ID 选择器：id="id"，唯一 */
-* { }              /* 通配符：所有元素 */
+~~~css
+p { }              /* 标签选择器：所有 p /
+.class { }         / 类选择器：class="class" /
+#id { }            / ID 选择器：id="id"，唯一 */ •  { }              /* 通配符：所有元素 */
+~~~
 
 #### 2.复合选择器
 
-div p { }          /* 后代选择器：div 里所有 p */
-div > p { }        /* 子选择器：div 的直接子 p */
-h1, h2, h3 { }     /* 并集选择器：都选中 */
-a:hover { }        /* 伪类：鼠标悬停 */
-li:nth-child(2){ } /* 第 2 个 li */
+~~~css
+div p { }          /* 后代选择器：div 里所有 p /
+div > p { }        / 子选择器：div 的直接子 p /
+h1, h2, h3 { }     /K 并集选择器：都选中 /
+a:hover { }        / 伪类：鼠标悬停 /
+li:nth-child(2){ } / 第 2 个 li */
+~~~
 
 #### 3.优先级
 
+~~~css
 !important > 行内(1000) > ID(100) > 类/伪类(10) > 标签(1) > 通配符(0)
+~~~
 
 #### 4.文字与文本
 
+~~~css
 p {
-  color: #333;              /* 颜色 */
-  font-size: 16px;          /* 字号 */
-  font-weight: bold;        /* 粗细 100-900 */
-  font-family: "微软雅黑";   /* 字体 */
-  line-height: 1.5;         /* 行高 */
-  text-align: center;       /* 对齐 left/center/right */
-  text-decoration: underline; /* 下划线 none 可去链接下划线 */
-  text-indent: 2em;         /* 首行缩进 */
+  color: #333;              /* 颜色 /
+  font-size: 16px;          / 字号 /
+  font-weight: bold;        / 粗细 100-900 /
+  font-family: "微软雅黑";   / 字体 /
+  line-height: 1.5;         / 行高 /
+  text-align: center;       / 对齐 left/center/right /
+  text-decoration: underline; / 下划线 none 可去链接下划线 /
+  text-indent: 2em;         / 首行缩进 */
 }
+~~~
 
 #### 5.背景
 
+~~~css
 div {
   background-color: #f5f5f5;
   background-image: url("bg.png");
-  background-repeat: no-repeat;    /* 是否平铺 */
-  background-position: center;     /* 位置 */
-  /* 简写 */
+  background-repeat: no-repeat;    /* 是否平铺 /
+  background-position: center;     / 位置 /
+  / 简写 */
   background: #f5f5f5 url("bg.png") no-repeat center;
 }
+~~~
 
 #### 6.盒子模型
 
 每个元素都是一个盒子：内容(content) + 内边距(padding) + 边框(border) + 外边距(margin)
 
+~~~css
 .box {
   width: 200px;
   height: 100px;
-  padding: 10px;                /* 内边距 */
-  border: 2px solid #000;       /* 边框 */
-  margin: 20px auto;            /* 外边距，auto 水平居中 */
-  box-sizing: border-box;       /* 宽度包含 padding 和 border，强烈推荐 */
-}
-
-padding / margin 四个值顺序：上 右 下 左（顺时针）
-
-padding: 10px 20px 30px 40px;
+  padding: 10px;                /* 内边距 /
+  border: 2px solid #000;       / 边框 /
+  margin: 20px auto;            / 外边距，auto 水平居中 /
+  box-sizing: border-box;       / 宽度包含 padding 和 border，强烈推荐 */
+} padding / margin 四个值顺序：上 右 下 左（顺时针） padding: 10px 20px 30px 40px;
 padding: 10px 20px;      /* 上下10，左右20 */
-
-### 四、盒模型与页面布局
-
-#### 1.display显示模式
-
-div   { display: block; }        /* 块：独占一行，可设宽高 */
-span  { display: inline; }       /* 行内：不独占行，宽高无效 */
-img   { display: inline-block; } /* 行内块：不独占行，可设宽高 */
-.none { display: none; }         /* 隐藏，不占位 */
+~~~
 
 #### 2.定位position
 
+~~~css
 .box {
   position: relative;  /* 相对定位：相对自身原位置，不脱离文档流 */
   position: absolute;  /* 绝对定位：相对最近的定位祖先，脱离文档流 */
   position: fixed;     /* 固定：相对浏览器窗口，如导航栏 */
   position: sticky;    /* 粘性：滚动到阈值时固定 */
   top: 10px; left: 20px;
+~~~
 
 #### 3.Flex弹性布局
 
+~~~css
 .container {
   display: flex;
-  justify-content: space-between; /* 主轴对齐：居中 center / 两端 space-between */
-  align-items: center;            /* 交叉轴对齐 */
-  flex-direction: row;            /* 方向 column 纵向 */
-  gap: 10px;                      /* 间距 */
+  justify-content: space-between; /* 主轴对齐：居中 center / 两端 space-between /
+  align-items: center;            / 交叉轴对齐 /
+  flex-direction: row;            / 方向 column 纵向 /
+  gap: 10px;                      / 间距 */
 }
+~~~
 
 #### 4.Gird网格布局
 
+~~~css
 .grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr; /* 三列等分 */
   gap: 20px;
 }
+~~~
 
 ### 注！！！
 
