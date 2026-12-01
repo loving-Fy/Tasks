@@ -39,7 +39,7 @@ JavaScript（简称JS）是一门脚本语言，给网页增加**交互与动态
 
 变量是存储数据的“容器”，在JavaScript中声明变量可以使用 var、let 和 const。现代开发中更推荐使用 let 声明可以被修改的变量，使用 const 声明常量（即一旦赋值不能再修改的值）。
 
-基本数据类型主要有六种：Number（数字，包含整数和小数）、String（字符串，用单引号或双引号包裹文本）、Boolean（布尔值，只有 true 和 false）、Undefined（声明了变量但未赋值）、Null（空值）以及 Symbol（表示独一无二的值）。
+基本数据类型主要有七种：Number（数字，包含整数和小数）、String（字符串，用单引号或双引号包裹文本）、Boolean（布尔值，只有 true 和 false）、Undefined（声明了变量但未赋值）、Null（空值）、Symbol（表示独一无二的值）、Biglnt(大整数）
 
 复杂数据类型主要是 Object（对象），它用来存储多个键值对的集合，比如一个用户的信息可以存储为 { name: '张三', age: 18 }。数组（Array）也是一种特殊的对象，用来按顺序存储一组数据，如 [1, 2, 3]。
 
