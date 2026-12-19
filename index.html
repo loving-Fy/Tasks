@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geek 极客组 · 招新网站 | 加入我们</title>
+<meta name="description" content="新思路 Geek 极客组招新官网：开发程序猿、产品经理、游戏开发、安全四个方向，热爱计算机、有 geek 精神的你，欢迎加入我们。">
+<meta name="theme-color" content="#F4A93F">
+<link rel="icon" href="assets/img/logo-geek.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== SVG 图标库（一次定义，全站 <use> 引用） ===== -->
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 16v-5a6 6 0 10-12 0v5l-1.6 2.2h15.2L18 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.6 20.4a2.6 2.6 0 004.8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20a1 1 0 01-1 1h-4v-6H9v6H5a1 1 0 01-1-1v-9.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 006 6l1.5-2 4 1.5v3a2 2 0 01-2.2 2A16.5 16.5 0 014.5 5.7 2 2 0 016.5 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h11a2 2 0 012 2v6a2 2 0 01-2 2H9l-4 3.5v-3.5H4a2 2 0 01-2-2v-6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17.5 9.5h2.7a2 2 0 012 2v5a2 2 0 01-2 2h-1v3l-3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.6 6.4L12 13l8.4-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.28 1.08 2.84.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-2 1.03-2.7-.1-.26-.45-1.28.1-2.66 0 0 .84-.27 2.75 1.03a9.5 9.5 0 015 0c1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.66.64.7 1.03 1.6 1.03 2.7 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0012 2z" fill="currentColor"/></symbol>
+  <symbol id="i-qq" viewBox="0 0 24 24"><path d="M12 2.5c-3.3 0-5.4 2.4-5.4 5.5 0 1-.4 1.7-.9 2.4-.8 1.1-1.5 2.3-1.5 4 0 1 .3 1.7.8 1.7.4 0 .8-.5 1.1-1.3.4 1.2 1.4 1.9 2.4 2.2-.5.6-.3 1.3.4 1.5 1 .3 2.2.4 3.1.4s2.1-.1 3.1-.4c.7-.2.9-.9.4-1.5 1-.3 2-1 2.4-2.2.3.8.7 1.3 1.1 1.3.5 0 .8-.7.8-1.7 0-1.7-.7-2.9-1.5-4-.5-.7-.9-1.4-.9-2.4 0-3.1-2.1-5.5-5.4-5.5z" fill="currentColor"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V6M6 11.5L12 5.5l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.4" r="2.9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.6 18.5c1-2.4 3.4-3.7 6.4-3.7s5.4 1.3 6.4 3.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+</svg>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="header">
+  <nav class="nav" aria-label="主导航">
+    <div class="nav-item has-qr">
+      <a class="nav-link" href="#introduction">Introduction
+        <svg class="nav-ico"><use href="#i-chevron"/></svg>
+      </a>
+      <div class="nav-qr">
+        <img src="assets/img/qr-group.jpg" alt="Geek 招新群二维码，群号 299263121" width="720" height="900">
+        <span>QQ 扫码加入 Geek 招新群</span>
+      </div>
+    </div>
+    <div class="nav-item"><a class="nav-link" href="#about">About US <svg class="nav-ico"><use href="#i-bell"/></svg></a></div>
+    <div class="nav-item"><a class="nav-link" href="https://recruit.new-thread.com/" target="_blank" rel="noopener">NewThread <svg class="nav-ico"><use href="#i-home"/></svg></a></div>
+    <div class="nav-item"><a class="nav-link" href="#contact">Contact Us <svg class="nav-ico"><use href="#i-phone"/></svg></a></div>
+    <div class="nav-item"><a class="nav-link" href="#qa">Q&amp;A <svg class="nav-ico"><use href="#i-chat"/></svg></a></div>
+  </nav>
+
+  <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#introduction">Introduction</a>
+    <a class="sub" href="#dev">开发程序猿</a>
+    <a class="sub" href="#pm">产品经理</a>
+    <a class="sub" href="#game">游戏开发</a>
+    <a class="sub" href="#security">安全</a>
+    <a href="#about">About US</a>
+    <a href="https://recruit.new-thread.com/" target="_blank" rel="noopener">NewThread</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#qa">Q&amp;A</a>
+    <div class="mobile-qr">
+      <img src="assets/img/qr-group.jpg" alt="Geek 招新群二维码" width="720" height="900" loading="lazy">
+      <span>QQ 扫码加入 Geek 招新群</span>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero">
+    <a class="brand" href="#home">
+      <img src="assets/img/logo-geek.jpg" alt="Geek 极客组标志" width="900" height="273">
+    </a>
+
+    <div class="hero-main">
+      <div class="deco deco-left" aria-hidden="true">
+        <svg viewBox="0 0 240 340" fill="none" stroke-linejoin="round">
+          <polygon points="58,18 92,78 24,78" stroke="#c9c9c9" stroke-width="1.4" fill="#fff"/>
+          <polygon points="30,92 60,144 0,144" stroke="#8f8f8f" stroke-width="1.6"/>
+          <polygon points="16,166 66,166 41,252" stroke="#111" stroke-width="4"/>
+          <polygon points="96,96 132,158 60,158" stroke="#8f8f8f" stroke-width="1.6"/>
+          <polygon points="124,34 152,84 96,84" stroke="#bbbbbb" stroke-width="1.4"/>
+          <polygon points="150,166 186,226 114,226" stroke="#111" stroke-width="2.6" fill="#fff"/>
+          <polygon points="196,120 224,168 168,168" stroke="#c9c9c9" stroke-width="1.4"/>
+          <polygon points="84,268 114,320 54,320" stroke="#9a9a9a" stroke-width="1.6"/>
+          <polygon points="18,278 54,338 -18,338" stroke="#d2d2d2" stroke-width="1.4" fill="#fff"/>
+        </svg>
+      </div>
+
+      <div class="deco deco-right" aria-hidden="true">
+        <svg viewBox="0 0 240 360" fill="none">
+          <rect x="52" y="18" width="46" height="46" transform="rotate(45 75 41)" stroke="#111" stroke-width="3.4"/>
+          <rect x="146" y="52" width="40" height="40" transform="rotate(45 166 72)" stroke="#bdbdbd" stroke-width="2"/>
+          <rect x="30" y="120" width="56" height="56" transform="rotate(45 58 148)" stroke="#8f8f8f" stroke-width="2.6"/>
+          <rect x="124" y="130" width="44" height="44" transform="rotate(45 146 152)" stroke="#c9c9c9" stroke-width="1.6"/>
+          <rect x="60" y="212" width="52" height="52" transform="rotate(45 86 238)" stroke="#111" stroke-width="3.2"/>
+          <rect x="156" y="230" width="38" height="38" transform="rotate(45 175 249)" stroke="#9a9a9a" stroke-width="2"/>
+          <rect x="16" y="296" width="44" height="44" transform="rotate(45 38 318)" stroke="#d2d2d2" stroke-width="1.6"/>
+        </svg>
+      </div>
+
+      <div class="hero-center">
+        <h1 class="hero-logo">
+          <img src="assets/img/logo-geek.jpg" alt="Geek 极客组" width="900" height="273">
+        </h1>
+        <p class="hero-tagline">Keep Curiosity.<br>The Power Of Change.</p>
+      </div>
+
+      <figure class="hero-team">
+        <img src="assets/img/team.jpg" alt="Geek 极客组成员工作场景插画" width="1400" height="893">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== Introduction ===== -->
+  <section class="intro" id="introduction">
+    <div class="waves waves-left" aria-hidden="true"></div>
+    <div class="waves waves-right" aria-hidden="true"></div>
+
+    <h2 class="intro-title">Introduction <svg class="title-ico"><use href="#i-chevron"/></svg></h2>
+
+    <div class="roles">
+
+      <article class="role-card" id="dev">
+        <div class="role-text">
+          <h3>开发程序猿</h3>
+          <p class="role-quote">“Stay Hungry，Stay Foolish”</p>
+          <p>前端：前端开发是创建Web或app视觉界面呈现给用户的过程通过HTML，CSS及JavaScript以及衍生出来的各种技术、框架、解决方案，实现互联网产品的用户界面交互。</p>
+          <p>后端：通常也称服务器端开发。不对用户显示,负责处理前端的请求，进行逻辑处理和数据交互。客户端: 移动应用开发是为了小型、无线计算设备编写软件的流程和程序的集合，例如智能手机或平板电脑。</p>
+        </div>
+        <figure class="role-art"><img src="assets/img/role-dev.jpg" alt="前端与后端开发角色插画" width="900" height="1125" loading="lazy"></figure>
+      </article>
+
+      <article class="role-card" id="pm">
+        <div class="role-text">
+          <h3>产品经理</h3>
+          <p class="role-quote">“好的软件的特征是,明明没用过，但总觉得用过似的。”</p>
+          <p>PM是针对某一项或是某一类的产品进行规划和管理的人员。 PM需要拥有缜密的产品逻辑思维，研究用户心理，负责产品的整个生命周期。 PM参与产品的UI和交互设计，为设计和开发确定产品原型，能够将产品变得有个性,操作变得舒适简单、自由。 PM需要一定的文档能力和沟通能力，能够在团队合作的过程中跟各个角色进行有效沟通。</p>
+        </div>
+        <figure class="role-art"><img src="assets/img/role-pm.jpg" alt="产品经理角色插画" width="630" height="719" loading="lazy"></figure>
+      </article>
+
+      <article class="role-card" id="game">
+        <div class="role-text">
+          <h3>游戏开发</h3>
+          <p class="role-quote">“TECH OTAKUS SAVE THE WORLD”</p>
+          <p>对游戏开发的热爱和追求，使我们相聚于此。 涉及计算机图形学的学习，我们使用物理模拟引擎Unity开发我们所追求的世界，一个故事，一个角色，在我们的世界里改变现实，创造新的可能，我们参与，我们改变，我们创造...</p>
+        </div>
+        <figure class="role-art"><img src="assets/img/role-game.jpg" alt="游戏开发角色插画" width="800" height="983" loading="lazy"></figure>
+      </article>
+
+      <article class="role-card" id="security">
+        <div class="role-text">
+          <h3>安全</h3>
+          <p class="role-quote">“路漫漫其修远兮，非大毅力者不能”</p>
+          <p>我们主要学习Web安全和二进制安全。在Web安全中我们将学习和实践Web漏洞挖掘技术，也将探索和讨论Web安全实践的方法。在二进制安全中我们专注于分析和防御与计算机程序、系统相关的威胁，同时实践漏洞分析和修补。耐心和钻研缺一不可。</p>
+        </div>
+        <figure class="role-art"><img src="assets/img/role-security.jpg" alt="网络安全方向角色插画" width="760" height="949" loading="lazy"></figure>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== About Us ===== -->
+  <section class="about" id="about">
+    <div class="about-frame">
+      <h2 class="about-title">About Us <svg class="title-ico"><use href="#i-person"/></svg></h2>
+
+      <div class="about-cards">
+        <article class="about-card">
+          <img class="about-icon" src="assets/img/about-meeting.jpg" alt="技术例会图标" width="500" height="628" loading="lazy">
+          <p>每周我们会举行一次技术例会，用来汇报我们的学习内容，供成员之间交流学习。</p>
+        </article>
+        <article class="about-card">
+          <img class="about-icon" src="assets/img/about-multi.jpg" alt="方向多元图标" width="500" height="636" loading="lazy">
+          <p>多元化是我们的特色。在这里，你可以拥有多种方向选择，前后端、安全、AI、产品/设计、游戏等。</p>
+        </article>
+        <article class="about-card">
+          <img class="about-icon" src="assets/img/about-hours.jpg" alt="三十小时图标" width="500" height="686" loading="lazy">
+          <p>耐心、毅力是我们必备的品质，每周我们会至少花 30 小时在实验室中，以保证技术的精进。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Us ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-frame">
+      <h2 class="contact-title">Contact Us <svg class="title-ico"><use href="#i-phone"/></svg></h2>
+
+      <ul class="contact-list">
+        <li>热爱计算机，具有 geek 精神，喜欢 DIY，动手能力较强</li>
+        <li>有编程 / 算法 / 硬件基础为佳（有作品可附上）</li>
+        <li>有足够的空余时间，热爱思考，对事物有自己的见解</li>
+      </ul>
+
+      <p class="contact-note">ps：非新思路统招只有通过发送邮件自我介绍后，收到邮件回执后才会被允许进群，在读学生，都可邮件到 <button class="mail-link" type="button" data-mail="newthread_geek@outlook.com">newthread_geek@outlook.com</button> 报名加入。（信中需备注个人基本信息以及意向方向，此招新活动为长期招新）</p>
+
+      <div class="contact-actions">
+        <button class="btn" type="button" data-open-group>QQ-Group <svg class="btn-ico"><use href="#i-qq"/></svg></button>
+        <button class="btn" type="button" data-mail="newthread_geek@outlook.com">E-mail <svg class="btn-ico"><use href="#i-mail"/></svg></button>
+        <!-- 彩蛋：Github 按钮跳转 B 站《Never Gonna Give You Up》官方 MV -->
+        <a class="btn" href="https://www.bilibili.com/video/BV1GJ411x7h7" target="_blank" rel="noopener noreferrer">Github <svg class="btn-ico"><use href="#i-github"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Q&A ===== -->
+  <section class="qa" id="qa">
+    <div class="qa-panel">
+      <h2 class="qa-title">More Questions<span class="qa-bubble" aria-hidden="true">💬</span></h2>
+
+      <ol class="qa-list">
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">1. 什么是 Geek（极客）？Geek 精神又是什么？</button>
+          <div class="qa-a"><p>拥有好奇之心，改变之力，爱钻研，能折腾。</p></div>
+        </li>
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">2. 招新是安排在什么时间？</button>
+          <div class="qa-a"><p>按照惯例，正式招新时间是在 9 月下旬 ~ 10 月上旬，不过今年会有一些改动，笔试地点一般在 9 号教学楼。如果想要了解我们，可以加入我们的 QQ 群，招新具体的安排 / 变动会在招新群通知。</p></div>
+        </li>
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">3. 我们有考核吗？考核流程是怎样的呀？</button>
+          <div class="qa-a"><p>嗯……我们一共有一轮笔试和两轮面试。权衡技术、经验和学习能力，第一轮是一些视野性的题目，淘汰率并不高。第二轮单独面试，根据你的笔试提出技术相关的问题、兴趣爱好、个人看法。最后一轮群面，首先问及时间分配上的问题，其次也会向你提出各种奇怪的问题。这一轮中许多题目其实并不难，也无标准答案，重在考察同学们在压力下的逻辑思维。全部通过成为预备成员啦。</p></div>
+        </li>
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">4. 考核是怎样的形式？</button>
+          <div class="qa-a"><p>在考核期间每人会拥有一位“长者”带你入门，学习技术与知识，交流经验与想法。完成每周的新人任务后再进行一次考核筛选后就可以成为 Geek 组正式成员啦！在考核期必须满足每周 30 个小时在实验室哦，所以考核期也不可以懈怠哦！</p></div>
+        </li>
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">5. 进入 Geek 组之后都有什么福利呢？</button>
+          <div class="qa-a"><p>一对一的新人指引，每一个成员都会有一个 mentor，带你初入门槛，与你一同成长。组内管理较宽松，在尊重其他人的前提下可以尽情发挥自己的个性。打破平淡，与同样疯狂的人把疯狂的 idea 实现，磨砺耐性、培养思维、成就梦想。Lab 设备 / 网络资源充足，闲暇之余也有组织活动。更有许多的故事等你来听~</p></div>
+        </li>
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">6. 进入团队会影响我的日常学习吗？</button>
+          <div class="qa-a"><p>你要知道大学是一个可以自由安排自己学习生活的地方。如果你想在上课之余充实自己、激励自己，最好的方法就是和比自己更优秀的人在一起。团队不缺优秀的人，而我们也期待同样优秀的你，让我们一起前进！小组里也有不少保研、考研的前辈们，大部分都能找到一个平衡点，而且团队的经历对你日后读研、工作都大有裨益。</p></div>
+        </li>
+        <li class="qa-item">
+          <button class="qa-q" type="button" aria-expanded="false">7. 老师以及学长学姐们的期望是什么？</button>
+          <div class="qa-a"><p>我们希望你有很强的自学能力，同时关注新事物、新技术，喜欢挑战，逻辑性强，善于和各种文化的人合作。“每个人都可以做自己想做的事情，每个人的方向不一样。如果你想做产品或有不错的 idea，那么就可以找志同道合的人一起合作。”</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg aria-hidden="true"><use href="#i-arrow-up"/></svg>
+</button>
+
+<!-- ===== 招新群弹窗 ===== -->
+<div class="modal" id="groupModal" hidden>
+  <div class="modal-mask" data-close-modal></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="groupModalTitle">
+    <h3 class="modal-title" id="groupModalTitle">加入 Geek 招新群</h3>
+    <p class="modal-sub">扫码关注招新动态，或邮件至
+      <button class="mail-link" type="button" data-mail="newthread_geek@outlook.com">newthread_geek@outlook.com</button>
+    </p>
+    <img class="modal-qr" src="assets/img/qr-group.jpg" alt="Geek 招新群二维码" width="720" height="900">
+    <p class="modal-hint">群号 299263121 · QQ 扫码加入</p>
+    <button class="modal-close" type="button" data-close-modal>关闭</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
